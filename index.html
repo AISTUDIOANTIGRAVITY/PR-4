@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plantilla de Jugadores</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Plantilla del Equipo</h1>
+            <p>Temporada Actual</p>
+        </header>
+
+        <main>
+            <div class="view-controls">
+                <button class="view-tab active" data-view="grid">Cuadrícula</button>
+                <button class="view-tab" data-view="list">Lista</button>
+            </div>
+            
+            <div class="players-container">
+                <div class="players-grid active-view" id="playersGrid">
+                    <!-- Jugadores se renderizarán aquí -->
+                </div>
+                <div class="players-list" id="playersList">
+                    <!-- Jugadores en modo lista se renderizarán aquí -->
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
